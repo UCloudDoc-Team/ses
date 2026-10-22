@@ -8,7 +8,6 @@
     * [产品概述](/ses/introduction/3001)
     * [产品功能](/ses/introduction/3003)
     * [产品优势](/ses/introduction/3005)
-    * [应用场景](/ses/introduction/3007)
     * [规格与限制](/ses/introduction/3009)
 * 快速入门
     * [邮件配置](/ses/quickstart/5001)
