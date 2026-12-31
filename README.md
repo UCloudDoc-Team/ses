@@ -4,9 +4,10 @@ UCloud SES 提供通知、验证和营销邮件发送服务，支持控制台、
 
 ## 开始使用
 
-1. [配置发信](/ses/quickstart/5001)：完成[发信域名认证](/ses/domain/6003)，创建[发信地址](/ses/guide/config/7003)和[邮件模板](/ses/guide/config/7005)。
-2. [发送测试邮件](/ses/quickstart/5003)：通过控制台、API 或 SMTP 发送第一封测试邮件。
-3. [配置 Webhook 回调](/ses/webhook/8201)：接收投递事件，并结合[投递回应](/ses/guide/7203)确认最终状态。
+1. [快速开始](/ses/quickstart/5007)：从准备工作到发送第一封邮件、确认发送结果的完整流程。
+2. [配置发信](/ses/quickstart/5001)：完成[发信域名认证](/ses/domain/6003)，创建[发信地址](/ses/guide/config/7003)和[邮件模板](/ses/guide/config/7005)。
+3. [发送测试邮件](/ses/quickstart/5003)：通过控制台、API 或 SMTP 发送第一封测试邮件。
+4. [配置 Webhook 回调](/ses/webhook/8201)：接收投递事件，并结合[投递回应](/ses/guide/7203)确认最终状态。
 
 ## 选择接入方式
 

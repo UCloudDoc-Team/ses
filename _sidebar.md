@@ -6,6 +6,7 @@
     * [产品概述](/ses/introduction/3001)
     * [规格与限制](/ses/introduction/3009)
 * 快速入门
+    * [快速开始](/ses/quickstart/5007)
     * [配置发信](/ses/quickstart/5001)
     * [发送测试邮件](/ses/quickstart/5003)
 * 控制台指南
